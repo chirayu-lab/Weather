@@ -1,86 +1,67 @@
 🌦 Weather Website
 📌 Description
 
-This is a modern Weather Website built using HTML, CSS, and JavaScript.
-It allows users to search for any city in the world and view real-time weather information including temperature, humidity, and weather conditions by leveraging the OpenWeatherMap API.
-
-The interface is clean, responsive, and user-friendly, making it simple for anyone to check the weather quickly.
+This is a simple Weather Website created using HTML, CSS, and JavaScript.
+It allows users to search for a city and view live weather details such as temperature, humidity, and weather condition using the OpenWeatherMap API.
 
 ✨ Features
 
 🔍 Search weather by city name
 
-🌡 Temperature displayed in Celsius
+🌡 Temperature in Celsius
 
 💧 Humidity percentage
 
-☁ Weather condition description (e.g., Clear, Rain, Clouds)
+☁ Weather condition description
 
-❌ Error message for invalid city names
+❌ Error message for invalid city
 
-🎨 Modern and responsive user interface
-
-⚡ Fast and lightweight
+🎨 Clean and modern user interface
 
 🛠 Technologies Used
 
-HTML5 – Structure and content
+HTML
 
-CSS3 – Styling and responsive layout
+CSS
 
-JavaScript (ES6) – DOM manipulation and API handling
+JavaScript
 
-OpenWeatherMap API – Fetching real-time weather data
-
-🌐 About OpenWeatherMap API
-
-The OpenWeatherMap API provides global weather data including:
-
-Current weather conditions
-
-Temperature in Celsius or Fahrenheit
-
-Humidity levels
-
-Wind speed and direction
-
-Weather descriptions and icons
-
-Why use this API?
-
-Free tier available for beginners
-
-Easy to integrate with JavaScript
-
-Reliable and updated data
-
-Note: You need a free API key from OpenWeatherMap
- to use this project.
+OpenWeatherMap API
 
 📁 Project Structure
 weather-website/
 │
-├── index.html      # Main HTML file
-├── style.css       # Styling for the website
-├── script.js       # JavaScript logic to fetch and display weather
-└── README.md       # Project documentation
+├── index.html
+├── style.css
+├── script.js
+└── README.md
 
-🔑 Setup & Installation
+🔑 API Key Required
 
-Clone or download this repository
+⚠ API key is NOT included for security reasons.
 
-Get an API Key:
+To run this project:
 
-Create a free account on OpenWeatherMap
+Create a free account on openweathermap.org
 
 Generate an API key
 
-Add your API key in script.js:
+Open script.js
+
+Replace:
+
+const apiKey = "";
+
+
+with:
 
 const apiKey = "YOUR_API_KEY_HERE";
 
+▶ How to Run the Project
 
-Run the project:
+Download or clone the repository
+
+Add your API key in script.js
 
 Open index.html in any modern browser
 
@@ -96,30 +77,16 @@ London
 
 Tokyo
 
-New York
-
 📚 Learning Outcomes
 
-By building this project, you will learn:
+Learned how to fetch data from an API
 
-How to fetch data from APIs using JavaScript
+Learned JSON handling in JavaScript
 
-Handling JSON responses and updating the DOM dynamically
+Improved frontend development skills
 
-Basic frontend development and UI/UX design principles
-
-Importance of API key security and best practices
+Understood basic API security
 
 👨‍🎓 Author
 
-Chirayu Mishra – Frontend Enthusiast | JavaScript Learner | Weather API Explorer
-
-🚀 Future Improvements
-
-🌍 Add country flag and map integration
-
-📈 Display 5-day weather forecast
-
-🌗 Switch between Celsius and Fahrenheit
-
-🎨 Enhanced animations based on weather condition
+Chirayu Mishra
