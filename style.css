@@ -1,13 +1,7 @@
-/* ------------------------------------- */
-/*  Reset & Global Styles                 */
-/* ------------------------------------- */
-
-/* Apply border-box sizing to all elements for easier layout */
 * {
     box-sizing: border-box;
 }
 
-/* Body styling: full height, centered content, nice gradient background */
 body {
     margin: 0;
     height: 100vh;
@@ -18,77 +12,63 @@ body {
     background: linear-gradient(135deg, #74ebd5, #9face6);
 }
 
-/* ------------------------------------- */
-/*  Main Weather App Card                 */
-/* ------------------------------------- */
-
+/* Main Card */
 .weather-app {
-    background: rgba(255, 255, 255, 0.85); /* Semi-transparent background */
-    backdrop-filter: blur(10px);           /* Blur effect for frosted glass look */
+    background: rgba(255, 255, 255, 0.85);
+    backdrop-filter: blur(10px);
     padding: 30px 25px;
-    border-radius: 20px;                  /* Rounded corners */
+    border-radius: 20px;
     width: 320px;
     text-align: center;
-    box-shadow: 0 20px 40px rgba(0,0,0,0.25); /* Soft shadow for depth */
-    animation: fadeIn 0.8s ease;           /* Fade-in animation on load */
+    box-shadow: 0 20px 40px rgba(0,0,0,0.25);
+    animation: fadeIn 0.8s ease;
 }
 
-/* ------------------------------------- */
-/*  Title Styling                         */
-/* ------------------------------------- */
-
+/* Title */
 .weather-app h1 {
     margin-bottom: 20px;
     font-size: 24px;
-    letter-spacing: 1px; /* Slight spacing between letters */
+    letter-spacing: 1px;
 }
 
-/* ------------------------------------- */
-/*  Search Box Styles                     */
-/* ------------------------------------- */
-
+/* Search */
 .search-box {
     display: flex;
-    gap: 10px;           /* Space between input and button */
+    gap: 10px;
     margin-bottom: 25px;
 }
 
 .search-box input {
-    flex: 1;             /* Take remaining space */
+    flex: 1;
     padding: 10px 12px;
     border-radius: 10px;
     border: none;
     outline: none;
     font-size: 14px;
-    background: #f1f1f1; /* Light gray background */
+    background: #f1f1f1;
 }
 
-/* Input focus effect */
 .search-box input:focus {
-    background: #e8f0fe; /* Light blue background on focus */
+    background: #e8f0fe;
 }
 
 .search-box button {
     padding: 10px 14px;
     border-radius: 10px;
     border: none;
-    background: #4facfe; /* Blue button */
+    background: #4facfe;
     color: white;
     font-weight: bold;
     cursor: pointer;
-    transition: transform 0.2s, box-shadow 0.2s; /* Smooth hover effects */
+    transition: transform 0.2s, box-shadow 0.2s;
 }
 
-/* Button hover effect */
 .search-box button:hover {
-    transform: translateY(-2px); /* Slight lift on hover */
-    box-shadow: 0 6px 15px rgba(79,172,254,0.5); /* Soft shadow */
+    transform: translateY(-2px);
+    box-shadow: 0 6px 15px rgba(79,172,254,0.5);
 }
 
-/* ------------------------------------- */
-/*  Weather Information Display           */
-/* ------------------------------------- */
-
+/* Weather Info */
 .weather-info {
     margin-top: 15px;
 }
@@ -109,14 +89,10 @@ body {
 .condition {
     font-size: 14px;
     margin: 6px 0;
-    opacity: 0.9; /* Slightly faded text */
+    opacity: 0.9;
 }
 
-/* ------------------------------------- */
-/*  Animations                            */
-/* ------------------------------------- */
-
-/* Fade-in animation for main card */
+/* Animation */
 @keyframes fadeIn {
     from {
         opacity: 0;
@@ -128,12 +104,9 @@ body {
     }
 }
 
-/* ------------------------------------- */
-/*  Responsive Styles                     */
-/* ------------------------------------- */
-
+/* Responsive */
 @media (max-width: 400px) {
     .weather-app {
-        width: 90%; /* Make card almost full width on small screens */
+        width: 90%;
     }
 }
